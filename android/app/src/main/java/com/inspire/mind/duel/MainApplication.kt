@@ -1,4 +1,4 @@
-package com.inspiremindduel
+package com.inspire.mind.duel
 
 import android.app.Application
 import com.facebook.react.PackageList

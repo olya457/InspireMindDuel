@@ -1,4 +1,4 @@
-package com.inspiremindduel
+package com.inspire.mind.duel
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
